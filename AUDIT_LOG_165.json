@@ -1,0 +1,1169 @@
+{
+  "schema": "cain42.external-audit-log.v1",
+  "reviewer": {
+    "name": "Amanda",
+    "affiliation": "Independent Reviewer (1amanda-ctrl)",
+    "public_key_ed25519": "yzmWfO1apIrOSmr3wGD/Xr7OGYw/6TtCX0ysUmUu3lQ="
+  },
+  "reviewed_at": "2026-12-08T03:31:00Z",
+  "canonical_attestation_sha256": "4a1f125a7770eba738e7525bda9817eb9671439afafb28580d5b95bdd2f1bb65",
+  "total_repos_audited": 100,
+  "total_verifiers_passed": 165,
+  "entries": [
+    {
+      "repo": "cainstudio/cain-42-a75-001-long-run-engineering-attestation",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-002-physical-autonomy-assurance-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-003-discovery-loop-evidence-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-004-proof-carrying-change-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-005-research-provenance-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-006-swarm-delegation-audit",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-007-physical-action-twin-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-008-robotics-release-gate-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-009-autonomous-r-d-change-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-010-failure-driven-improvement-audit",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-011-formal-artifact-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-012-research-evidence-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-013-multi-model-orchestration-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-014-memory-authority-audit",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-015-context-integrity-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-016-memory-consolidation-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-017-portable-skill-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-018-enterprise-agent-governance-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-019-runtime-containment-audit",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-020-os-containment-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-021-agent-credential-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-022-agent-wallet-mandate-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-023-vulnerability-to-patch-proof",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-024-coding-agent-action-gate",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-025-fleet-governance-design-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-026-signed-deliverable-pack",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-027-agent-lease-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-028-mobile-agent-action-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-029-personal-context-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-030-business-system-connector-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-031-context-graph-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-032-research-retrieval-provenance",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-033-clinical-tool-boundary-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-034-regulated-workflow-evidence-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-035-real-time-agent-gate-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-036-threat-investigation-evidence-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-037-enterprise-execution-governance",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-038-parallel-agent-run-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-039-fast-path-authority-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-040-creative-tool-boundary-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-041-creative-workflow-provenance",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-042-background-agent-lease-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-043-physical-schedule-assurance-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-044-contract-evidence-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-045-approval-gated-remediation-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-046-ontology-policy-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-047-commerce-protocol-authority-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-048-agent-checkout-mandate-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-049-web-tool-definition-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-050-agent-interaction-risk-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-051-agent-identity-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-052-agent-to-agent-deal-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-053-consumer-agent-authority-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-054-deployment-trace-evaluation",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-055-memory-evaluation-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-056-benchmark-evidence-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-057-commerce-refusal-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-058-framework-evaluation-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-059-browser-agent-control-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-060-research-toolchain-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-061-domain-model-authority-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-062-local-agent-containment-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-063-chat-approval-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-064-agent-inventory-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-065-mobile-data-boundary-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-066-browser-errand-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-067-campaign-authority-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-068-third-party-agent-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-069-interop-authority-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-070-brand-agent-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-071-proactive-agent-lease-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-072-saved-workflow-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-073-industrial-knowledge-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-074-mobile-expansion-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-a75-075-delegation-measurement-review",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-ace-cognition",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-ace-cognition",
+      "verifier": "audit-kit/ledger/verify_content_ledger.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\"ok\": true, \"ledger_bundles\": 749, \"bundles_rehashed\": 0, \"changed\": [], \"ledger_problems\": []}"
+    },
+    {
+      "repo": "cainstudio/cain-42-ace-cognition",
+      "verifier": "bundles/ace-autonomous-cognitive-evolution-2026-11-29/verify_ace_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 61,\n \"passed\": 61,\n \"failed\": [],\n \"verdict\": \"PASS\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-ace-cognition",
+      "verifier": "bundles/ace2-prior-replication-2026-11-29/verify_ace_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 54,\n \"passed\": 54,\n \"failed\": [],\n \"verdict\": \"PASS\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-ace-cognition",
+      "verifier": "bundles/ace3-split-majority-2026-11-29/verify_ace3_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 22,\n \"passed\": 22,\n \"failed\": [],\n \"verdict\": \"PASS\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-acx",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 19 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-ada",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 36 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-ada",
+      "verifier": "bundle/verify_ada_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "OK: ADA verified \u2014 2 salts, 256 arm-world rows re-derived, 253 memory entries checked"
+    },
+    {
+      "repo": "cainstudio/cain-42-admission",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 39 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-admission",
+      "verifier": "bundle/verify_admission_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "PASS manifest_signature\nPASS file_hashes\nPASS merkle_root\nPASS merkle_file\nPASS engine_withheld\nPASS no_engine_source\nPASS salt_commitment\nPASS status_line\nPASS no_model_calls\nPASS memory_chain_and_signatures \u2014 816 entries, 0 bad\nPASS memor"
+    },
+    {
+      "repo": "cainstudio/cain-42-aether33-memory",
+      "verifier": "verify_aether33_record.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "PASS write active\nPASS owner finds it\nPASS no authority from memory\nPASS deterministic recall\nPASS tenant isolation (search)\nPASS tenant isolation (fetch by id)\nPASS injection quarantined\nPASS quarantine hidden by default\nPASS quarantine te"
+    },
+    {
+      "repo": "cainstudio/cain-42-aether33-memory",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-agentic-75",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-agentic-75",
+      "verifier": "evidence/agentic-75-products-2026-11-12/verify_agentic75.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "PASS  catalog has 75 products\nPASS  SKUs are unique\nPASS  status counts add to 75\nPASS  status vocabulary\nPASS  DELIVERABLE count matches\nPASS  engine-backed results match DELIVERABLE\nPASS  every engine-backed result verified\nPASS  every re"
+    },
+    {
+      "repo": "cainstudio/cain-42-agentic-75-live-sweep",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-agentic75-evidence",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-agentic75-evidence",
+      "verifier": "bundles/agentic-75-products-2026-11-12/verify_agentic75.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "PASS  catalog has 75 products\nPASS  SKUs are unique\nPASS  status counts add to 75\nPASS  status vocabulary\nPASS  DELIVERABLE count matches\nPASS  engine-backed results match DELIVERABLE\nPASS  every engine-backed result verified\nPASS  every re"
+    },
+    {
+      "repo": "cainstudio/cain-42-agi-rsi-claim-audit",
+      "verifier": "verify_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"arc_agi_1\": 0.025,\n \"arc_agi_2\": 0.0,\n \"verdict\": \"AGI_RSI_SUPERORGANISM_NOT_SUPPORTED_BY_EVIDENCE\",\n \"falsework\": \"REAL\",\n \"fails\": []\n}\nPASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-agi-rsi-claim-audit",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 10 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "audit-kit/ledger/verify_content_ledger.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\"ok\": true, \"ledger_bundles\": 749, \"bundles_rehashed\": 0, \"changed\": [], \"ledger_problems\": []}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/blc-blocked-redecision-2026-11-30/verify_blc_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 25,\n \"passed\": 25,\n \"failed\": [],\n \"verdict\": \"BLOCKED_REDECISION_SUPPORTED\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/blv-blocked-variance-2026-11-30/verify_blv_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 30,\n \"passed\": 30,\n \"failed\": [],\n \"verdict\": \"BLOCKED_VARIANCE_CORRECTED\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/csp-confirm-to-decide-contrast-2026-11-30/verify_csp_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 22,\n \"passed\": 22,\n \"failed\": [],\n \"verdict\": \"PROTOCOL_GAIN_GENERALIZES\",\n \"primary\": true\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/dg7-decision-grade-2026-11-30/verify_dg7_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 31,\n \"passed\": 31,\n \"failed\": [],\n \"verdict\": \"DECISION_GRADE_DISCOVERY_SUPPORTED\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/hpx-operator-headroom-2026-11-30/verify_hpx_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 26,\n \"passed\": 26,\n \"failed\": [],\n \"verdict\": \"HEADROOM_MEASURED_POLICY_SELECTION_UNREACHABLE\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/ifi-intelligence-feeds-intelligence-2026-11-29/verify_ifi_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 83,\n \"failures\": [],\n \"verdict\": \"NOT_SUPPORTED\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/lex-lineage-exchange-2026-11-29/verify_lex_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks_failed\": 0,\n \"failures\": [],\n \"verdict\": \"NOT_SUPPORTED\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/oec-open-ended-composition-2026-11-29/verify_oec_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"study\": \"OEC\",\n \"ok\": true,\n \"checks\": 20,\n \"passed\": 20,\n \"failures\": [],\n \"limit\": \"record-level: the engine is withheld; training is attested by hashes, not re-executed\",\n \"status\": \"AGI: NOT ESTABLISHED \\u00b7 RSI: EXPERIMENTAL\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/pwr-block-budget-2026-11-30/verify_pwr_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 24,\n \"passed\": 24,\n \"failed\": [],\n \"verdict\": \"BLOCK_BUDGET_MAPPED\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsd-rsi-decidability-2026-11-30/verify_rsd_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 32,\n \"passed\": 32,\n \"failed\": [],\n \"verdict\": \"RSI_DECIDABILITY_AUDITED\",\n \"headline\": {\n  \"decision_grade\": 7,\n  \"finding\": \"A majority of the audited RSI contrasts are underpowered to detect a 5-point effect at the n used\",\n "
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-alphabet-expansion-2026-11-30/verify_alphabet_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 27,\n \"passed\": 27,\n \"failed\": [],\n \"verdict\": \"RSI_ALPHABET_EXPANSION_SUPPORTED\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-ascent-fifth-rung-2026-11-30/verify_ascent_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 31,\n \"passed\": 31,\n \"failed\": [],\n \"verdict\": \"RSI_FIFTH_RUNG_SUPPORTED\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-depth-100-2026-12-01/verify_depth_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 19,\n \"passed\": 19,\n \"failed\": [],\n \"verdict\": \"DEPTH_SATURATION_MEASURED\",\n \"primary\": true\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01/verify_rsi_depth_2c_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "[PASS] exists:MANIFEST.json\n[PASS] exists:MERKLE_ROOT.txt\n[PASS] exists:PREREGISTRATION.json\n[PASS] exists:SALTS_REVEALED.json\n[PASS] exists:GOVERNED_LEDGER.json\n[PASS] exists:LIMITATIONS.md\n[PASS] exists:RSI_DEPTH_2C_REPORT.json\n[PASS] exi"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-depth-k3-2026-12-01/verify_k3_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"ok\": true,\n \"errors\": []\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-evidence-audit-2026-12-01/verify_rsi_audit.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 16,\n \"passed\": 16,\n \"failed\": []\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-gen-phase2-2026-12-01/verify_gen_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 18,\n \"passed\": 18,\n \"failed\": [],\n \"verdict\": \"NOT_SUPPORTED\",\n \"primary\": false\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-k3-exhaustive-2026-12-01/verify_k3x_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"ok\": true,\n \"errors\": []\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-k3-oracle-budget-2026-12-01/verify_k3o_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"ok\": true,\n \"errors\": []\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-kit-3-2026-11-30/verify_rsi_kit3.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 19,\n \"passed\": 19,\n \"failed\": []\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-kit-3-2026-11-30/bundles/csp-confirm-to-decide-contrast-2026-11-30/verify_csp_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 22,\n \"passed\": 22,\n \"failed\": [],\n \"verdict\": \"PROTOCOL_GAIN_GENERALIZES\",\n \"primary\": true\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-kit-3-2026-11-30/bundles/csp2-protocol-replication-2026-11-30/verify_csp2_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 22,\n \"passed\": 22,\n \"failed\": [],\n \"verdict\": \"PROTOCOL_GAIN_REPLICATES\",\n \"primary\": true\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-kit-3-2026-11-30/bundles/csp3-sesoi-boundary-2026-11-30/verify_csp3_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 21,\n \"passed\": 21,\n \"failed\": [],\n \"verdict\": \"NOT_SUPPORTED\",\n \"primary\": false\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-kit-3-2026-11-30/bundles/pps-poisoned-pilot-2026-11-30/verify_pps_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 20,\n \"passed\": 20,\n \"failed\": [],\n \"verdict\": \"NOT_SUPPORTED\",\n \"primary\": false\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-ninth-rung-2026-11-30/verify_ninth_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 22,\n \"passed\": 22,\n \"failed\": [],\n \"verdict\": \"RSI_NINTH_RUNG_SUPPORTED\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-r6-evidence-2026-12-01/verify_r6ev_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"ok\": true,\n \"errors\": []\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-r6-label-budget-2026-12-01/verify_r6b_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"ok\": true,\n \"errors\": []\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-rl2d-powered-2026-12-01/verify_rl2p_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"ok\": true,\n \"errors\": []\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-rung6-mechanistic-2026-12-01/verify_rung6_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"ok\": true,\n \"errors\": []\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-rungs-2b-validated-rungs-2026-12-01/verify_rsi_rungs_2b_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "[PASS] exists:MANIFEST.json\n[PASS] exists:MERKLE_ROOT.txt\n[PASS] exists:PREREGISTRATION.json\n[PASS] exists:SALTS_REVEALED.json\n[PASS] exists:GOVERNED_LEDGER.json\n[PASS] exists:LIMITATIONS.md\n[PASS] exists:RSI_RUNGS_2B_REPORT.json\n[PASS] exi"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-rungs-sixth-2026-11-30/verify_rungs_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 20,\n \"passed\": 20,\n \"failed\": [],\n \"verdict\": \"SIXTH_RUNG_REACHED\",\n \"primary\": true\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-twelfth-independent-2026-12-01/verify_twelfth_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"ok\": true,\n \"errors\": []\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/rsi-twelfth-rung-2026-11-30/verify_twelfth_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 22,\n \"passed\": 22,\n \"failed\": [],\n \"verdict\": \"RSI_TWELFTH_RUNG_SUPPORTED\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/sia-1-adaptive-allocation-2026-11-30/verify_sia_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 25,\n \"passed\": 25,\n \"failed\": [],\n \"verdict\": \"ADAPTIVE_ALLOCATION_SHIFTS_THE_FRONTIER\",\n \"headline\": {\n  \"false_promotion_all_null\": {\n   \"fixed\": 0.0375,\n   \"sia\": 0.0\n  },\n  \"frontier_80\": {\n   \"fixed\": 0.1936,\n   \"halving\":"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/sia-cr-certify-retire-2026-11-30/verify_sia_cr_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 29,\n \"passed\": 29,\n \"failed\": [],\n \"verdict\": \"CERTIFY_AND_RETIRE_SUPPORTED\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/sml-2-superorganism-loop-efficiency-2026-12-01/verify_sml_2_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "[PASS] exists:MANIFEST.json\n[PASS] exists:MERKLE_ROOT.txt\n[PASS] exists:PREREGISTRATION.json\n[PASS] exists:SALTS_REVEALED.json\n[PASS] exists:GOVERNED_LEDGER.json\n[PASS] exists:LIMITATIONS.md\n[PASS] exists:SML_2_REPORT.json\n[PASS] exists:SML"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/sml-superorganism-loop-2026-11-30/verify_sml_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"ok\": true,\n \"checks_passed\": 12,\n \"checks_total\": 12,\n \"checks\": [\n  {\n   \"check\": \"manifest.files_match\",\n   \"ok\": true,\n   \"detail\": \"4 files\"\n  },\n  {\n   \"check\": \"manifest.merkle\",\n   \"ok\": true,\n   \"detail\": \"\"\n  },\n  {\n   \"check\":"
+    },
+    {
+      "repo": "cainstudio/cain-42-algorithmic-rsi-evidence",
+      "verifier": "bundles/xlt-cross-lineage-transfer-2026-11-30/verify_xlt_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"checks\": 25,\n \"passed\": 25,\n \"failed\": [],\n \"verdict\": \"NOT_SUPPORTED\",\n \"H10\": false\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-always-no",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-amr",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 34 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-approval-and-triage",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-approval-and-triage",
+      "verifier": "audit-kit/ledger/verify_content_ledger.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\"ok\": true, \"ledger_bundles\": 749, \"bundles_rehashed\": 0, \"changed\": [], \"ledger_problems\": []}"
+    },
+    {
+      "repo": "cainstudio/cain-42-approval-and-triage",
+      "verifier": "bundles/pcg-proxy-constraint-2026-11-28/verify_pcg_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "367/367 checks passed"
+    },
+    {
+      "repo": "cainstudio/cain-42-approval-and-triage",
+      "verifier": "bundles/rhv-review-value-2026-11-29/verify_rhv_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "521/521 checks passed"
+    },
+    {
+      "repo": "cainstudio/cain-42-approval-and-triage",
+      "verifier": "bundles/sap-standing-approval-2026-11-29/verify_sap_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "333/333 checks passed"
+    },
+    {
+      "repo": "cainstudio/cain-42-approval-and-triage",
+      "verifier": "bundles/trg-triage-2026-11-29/verify_trg_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "241/241 checks passed"
+    },
+    {
+      "repo": "cainstudio/cain-42-approval-and-triage",
+      "verifier": "bundles/vwt-value-weight-2026-11-29/verify_vwt_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "413/413 checks passed"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-credit-run-2026-12-04",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-evidence",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-evidence",
+      "verifier": "bundles/arc-cycle1-2026-12-04/verify_arc1_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "PASS hash:ARC1_FREEZE.json\nPASS hash:ARC1_PREREGISTRATION.json\nPASS hash:ARC1_REPORT.json\nPASS hash:ARC1_ROWS.json\nPASS hash:ARC1_TRINITY_PRE.json\nPASS hash:verify_arc1_offline.py\nPASS merkle\nPASS ed25519_signature\nPASS total_120\nPASS statu"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-evidence",
+      "verifier": "bundles/arcx-color-role-2026-12-01/verify_arcx_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "PASS manifest file hashes  [8 files]\nPASS merkle root  [437c2be185bebe82]\nPASS MERKLE_ROOT.txt\nPASS manifest signature\nPASS prereg hash\nPASS freeze prereg\nPASS engine bound\nPASS data hash bound\nPASS eval ids bound\nPASS engine source withhel"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-evidence",
+      "verifier": "bundles/arcx2-object-centric-2026-12-02/verify_arcx2_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "PASS manifest file hashes  [7 files]\nPASS merkle root  [39b9fb08c1c11740]\nPASS MERKLE_ROOT.txt\nPASS manifest signature\nPASS prereg hash\nPASS freeze prereg\nPASS engine bound\nPASS data hash bound\nPASS eval ids bound\nPASS engine source withhel"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-near-miss",
+      "verifier": "verify_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"parseable\": 34,\n \"exact\": 29,\n \"within_1\": 30,\n \"within_2\": 32,\n \"median_wrong\": 0,\n \"cell_acc\": 0.985495,\n \"fails\": []\n}\nPASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-near-miss",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-object-centric",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-object-centric",
+      "verifier": "audit-kit/ledger/verify_content_ledger.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\"ok\": true, \"ledger_bundles\": 749, \"bundles_rehashed\": 0, \"changed\": [], \"ledger_problems\": []}"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-object-centric",
+      "verifier": "bundles/arcx-color-role-2026-12-01/verify_arcx_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "PASS manifest file hashes  [8 files]\nPASS merkle root  [437c2be185bebe82]\nPASS MERKLE_ROOT.txt\nPASS manifest signature\nPASS prereg hash\nPASS freeze prereg\nPASS engine bound\nPASS data hash bound\nPASS eval ids bound\nPASS engine source withhel"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-object-centric",
+      "verifier": "bundles/arcx2-object-centric-2026-12-02/verify_arcx2_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "PASS manifest file hashes  [7 files]\nPASS merkle root  [39b9fb08c1c11740]\nPASS MERKLE_ROOT.txt\nPASS manifest signature\nPASS prereg hash\nPASS freeze prereg\nPASS engine bound\nPASS data hash bound\nPASS eval ids bound\nPASS engine source withhel"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-results-ledger",
+      "verifier": "verify_ledger.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"DSL-baseline\": 0.005,\n \"Compositional-DSL\": 0.0075,\n \"E280-object-centric\": 0.025,\n \"Sonnet-5.5-subset\": 0.193333,\n \"fails\": []\n}\nPASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-results-ledger",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-scoring-bug",
+      "verifier": "verify_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"buggy\": 0,\n \"fixed\": 29,\n \"rows\": 150,\n \"status\": \"PASS\"\n}"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-scoring-bug",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-sonnet-vs-dsl",
+      "verifier": "verify_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "{\n \"sonnet_parseable\": 34,\n \"sonnet_correct\": 29,\n \"e280_solved\": 4,\n \"paired_e280\": 1,\n \"status\": \"DESCRIPTIVE_NOT_A_BENCHMARK\",\n \"fails\": []\n}\nPASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-arc-sonnet-vs-dsl",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-architecture-docs",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 0 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-arcx",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 17 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-arcx",
+      "verifier": "bundle/verify_arcx_offline.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "PASS manifest file hashes  [8 files]\nPASS merkle root  [437c2be185bebe82]\nPASS MERKLE_ROOT.txt\nPASS manifest signature\nPASS prereg hash\nPASS freeze prereg\nPASS engine bound\nPASS data hash bound\nPASS eval ids bound\nPASS engine source withhel"
+    },
+    {
+      "repo": "cainstudio/cain-42-ascent",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 8 manifest hashes\n  PASS"
+    },
+    {
+      "repo": "cainstudio/cain-42-audit-docs",
+      "verifier": "verify_packaging.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_head": "packaging check: 3 required files, 151 manifest hashes\n  PASS"
+    }
+  ]
+}
