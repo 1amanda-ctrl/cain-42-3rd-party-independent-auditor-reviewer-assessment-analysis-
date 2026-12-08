@@ -1,0 +1,101 @@
+=== CAIN-42 INDEPENDENT AUDIT EVIDENCE LOG ===
+Timestamp (UTC): 2026-12-07T17:04:50Z
+Kernel / Arch:   Linux 5.15.189-android13-8-00034-g07e392586056-ab15935128 aarch64
+Python Version:  Python 3.14.10
+Cryptography:    51.0.0
+NumPy Version:   2.5.5
+
+=== REPOSITORY COMMIT SHAS ===
+cain-42-algorithmic-rsi-evidence: 98a819916dbee0f33e2a6aa59584c8394ec010ae
+cain42-ksr81r-engine-replay:      9c1b2f7256b01a0b58b666f4048ac76c12d93f4b
+
+=== 1. PACKAGING & UNIT TESTS (cain-42-algorithmic-rsi-evidence) ===
+packaging check: 3 required files, 0 manifest hashes
+  PASS
+
+=== 2. STANDALONE BUNDLE OFFLINE VERIFIERS (34/34) ===
+Standalone Bundle Offline Verifiers: 34 passed, 0 failed
+
+=== 3. NEGATIVE TAMPER TEST (sml-superorganism-loop-2026-11-30) ===
+{
+ "ok": false,
+ "checks_passed": 10,
+ "checks_total": 12,
+ "checks": [
+  {
+   "check": "manifest.files_match",
+   "ok": false,
+   "detail": "4 files"
+  },
+  {
+   "check": "manifest.merkle",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "check": "manifest.signature",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "report.status_line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "report.model_calls_zero",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "rows.count",
+   "ok": true,
+   "detail": "36"
+  },
+  {
+   "check": "rows.rederived",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "hypotheses.all_supported_matches_verdict",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "H4.recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "H8.recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "H9.memory_all_valid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "verdict",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}
+TAMPER REJECTED AS EXPECTED
+
+=== 4. KSR-84R ENGINE REPLAY SEAL & STATISTICAL VERIFICATION (10/10) ===
+PASS manifest_hashes [[]]
+PASS no_unlisted_files [[]]
+PASS merkle_root
+PASS scope_is_8_of_40 [[1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007]]
+PASS all_16_arms_10_gens
+PASS mismatch_accounting
+PASS verdict_follows [PASS]
+PASS hash_seed_invariance_of_science [inventions={19}, solve={0.7667}]
+PASS hash_seed_cost_varies
+PASS status_line
+
+10/10 checks passed
